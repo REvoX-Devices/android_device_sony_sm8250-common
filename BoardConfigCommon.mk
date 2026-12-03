@@ -224,3 +224,4 @@ BUILD_BROKEN_MISSING_REQUIRED_MODULES := true
 
 include vendor/sony/sm8250-common/BoardConfigVendor.mk
 -include vendor/sony/extra/BoardConfigExtra.mk
+-include vendor/sony/so51a/BoardConfigSo51a.mk

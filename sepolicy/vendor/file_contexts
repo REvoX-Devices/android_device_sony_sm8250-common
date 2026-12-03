@@ -1,1 +1,4 @@
 /(vendor|odm|vendor/odm)/bin/chg-pwr-service    u:object_r:chg_pwr_service_exec:s0
+
+# Osaifu-Keitai: stock SO-51A secure element HAL (1.2) and its config
+/vendor/bin/hw/android\.hardware\.secure_element@1\.2-service    u:object_r:hal_secure_element_default_exec:s0
